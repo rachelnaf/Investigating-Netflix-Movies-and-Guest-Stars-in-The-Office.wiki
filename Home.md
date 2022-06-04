@@ -1,0 +1,1 @@
+This is the guided project from Datacamp to solve real business problem using Python.
